@@ -1,0 +1,32 @@
+{
+	"node": "n8n-nodes-dataandapis.dataAndApis",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Utility", "Data & Storage"],
+	"alias": [
+		"VAT",
+		"VIES",
+		"sanctions",
+		"OFAC",
+		"email validation",
+		"phone validation",
+		"IBAN",
+		"geocoding",
+		"currency",
+		"holidays",
+		"barcode",
+		"IP lookup"
+	],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://github.com/Data-And-Apis/n8n-nodes-dataandapis#credentials"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://github.com/Data-And-Apis/n8n-nodes-dataandapis#readme"
+			}
+		]
+	}
+}
