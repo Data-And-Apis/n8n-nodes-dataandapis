@@ -16,7 +16,7 @@ export class DataAndApisApi implements ICredentialType {
 		dark: 'file:../icons/dataandapis.dark.svg',
 	};
 
-	documentationUrl = 'https://github.com/Data-And-Apis/n8n-nodes-dataandapis#credentials';
+	documentationUrl = 'https://dataandapis.com/integrations/n8n#credentials';
 
 	properties: INodeProperties[] = [
 		{

@@ -20,12 +20,12 @@
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://github.com/Data-And-Apis/n8n-nodes-dataandapis#credentials"
+				"url": "https://dataandapis.com/integrations/n8n#credentials"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://github.com/Data-And-Apis/n8n-nodes-dataandapis#readme"
+				"url": "https://dataandapis.com/integrations/n8n"
 			}
 		]
 	}

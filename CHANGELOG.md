@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.2
+
+- The node's documentation links and the credential's help link open the
+  setup guide at https://dataandapis.com/integrations/n8n instead of this
+  README.
+- Published through npm trusted publishing (no npm token).
+
 ## 0.1.1
 
 - README: the node is verified by n8n and installs from the canvas on n8n

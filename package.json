@@ -1,6 +1,6 @@
 {
 	"name": "n8n-nodes-dataandapis",
-	"version": "0.1.1",
+	"version": "0.1.2",
 	"description": "n8n node for Data and APIs: validate VAT numbers, emails, phone numbers and IBANs, screen sanctions lists, and look up companies, places, holidays, rates and more",
 	"license": "MIT",
 	"homepage": "https://dataandapis.com/apis?ref=n8n",
