@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.1
+
+- README: the node is verified by n8n and installs from the canvas on n8n
+  Cloud. No code changes.
+
 ## 0.1.0
 
 First release.

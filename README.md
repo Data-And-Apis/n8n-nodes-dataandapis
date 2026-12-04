@@ -26,7 +26,7 @@ The **Data and APIs** node is now in the nodes panel.
 
 ### n8n Cloud
 
-Verified community nodes are installed from the canvas: open the nodes panel, search for **Data and APIs** and select **Install node**. This works once n8n has verified the package. Until then, use a self-hosted instance.
+The node is verified by n8n, so on n8n Cloud it installs from the canvas: open the nodes panel, search for **Data and APIs** and select **Install node**. If it doesn't show up, turn on the **Verified Community Nodes** option in the n8n Cloud Admin Panel and restart your instance.
 
 ## Credentials
 
